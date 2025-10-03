@@ -9,7 +9,7 @@
  - Responsive design
 
    # How to run locally
-   1) Clone this repository or download on zip file :
+   1) Clone this repository or download on zip file: https://github.com/DEVLilianML/Student-todo-app.git
    2) Open the folder on your computer
    3) Open the file index.html in the web browser
   
